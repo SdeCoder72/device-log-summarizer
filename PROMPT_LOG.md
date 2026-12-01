@@ -4,7 +4,7 @@
 
 ---
 ## 1. Initial prompt
-> Write a Python script that loads given JSON output and generates a bar chart comparing the average temperature >per device using matplotlib
+> Write a Python script that loads given JSON output and generates a bar chart comparing the average temperature per device using matplotlib
 >
 > (I also pasted my summary.json sample with DEV_A and DEV_C.)
 
